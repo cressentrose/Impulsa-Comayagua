@@ -1,0 +1,23 @@
+﻿@{
+    ViewData["Title"] = "SolicitudRetiro";
+}
+
+<h2>SolicitudRetiro</h2>
+
+@(Html.DevExtreme().DataGrid<Impulsa_Comayagua_DevExtreme.Models.SolicitudRetiro>()
+    .DataSource(ds => ds.WebApi()
+        .Controller("SolicitudRetiro")
+        .LoadAction("Get")
+        .InsertAction("Post")
+        .UpdateAction("Put")
+        .DeleteAction("Delete")
+    )
+    .RemoteOperations(true)
+    .Columns(columns => {
+    })
+    .Editing(e => e
+        .AllowAdding(true)
+        .AllowUpdating(true)
+        .AllowDeleting(true)
+    )
+)

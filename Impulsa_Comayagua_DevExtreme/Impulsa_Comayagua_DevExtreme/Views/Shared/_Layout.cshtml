@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Impulsa Comayagua</title>
+    <link href="~/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+
+    @* Uncomment to use the HtmlEditor control *@
+    @*<script src="@Url.Content("~/Scripts/dx-quill.min.js")"></script>*@
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
+
+    @Styles.Render("~/Content/bundle")
+    @Styles.Render("~/Content/DevExtremeBundle")
+    @Scripts.Render("~/Scripts/bundle")
+    @Scripts.Render("~/Scripts/DevExtremeBundle")
+</head>
+
+<body style="padding-top: 3.5rem;">
+
+    <nav class="navbar navbar-light bg-white fixed-top navbar-expand-md navbar-pastel">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/">Impulsa Comayagua</a>
+
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar" aria-expanded="false" aria-controls="navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div id="navbar" class="collapse navbar-collapse">
+                <ul class="navbar-nav me-auto">
+
+                    <li class="nav-item">
+                        <a href="@Url.Action("Index", "Home")" class="nav-link">
+                            Inicio
+                        </a>
+                    </li>
+                    <li class="nav-item"><a href="@Url.Action("Beneficiarios", "Home")" class="nav-link">Beneficiarios</a></li>
+                    <li class="nav-item"><a href="@Url.Action("Usuarios", "Home")" class="nav-link">Usuarios</a></li>
+                    <li class="nav-item"><a href="@Url.Action("RolUsuario", "Home")" class="nav-link">Roles</a></li>
+                    <li class="nav-item"><a href="@Url.Action("Categorias", "Home")" class="nav-link">Categorias</a></li>
+                    <li class="nav-item"><a href="@Url.Action("Organizacion", "Home")" class="nav-link">Organizaciones</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                           data-bs-toggle="dropdown" aria-expanded="false">
+                            Campa&ntilde;as
+                        </a>
+                        <ul class="dropdown-menu dropdown-pastel">
+                            <li><a class="dropdown-item" href="@Url.Action("Campanas", "Home")">Campa&ntilde;as</a></li>
+                            <li><a class="dropdown-item" href="@Url.Action("CampanaPersonal", "Home")">Campa&ntilde;a Personal</a></li>
+                            <li><a class="dropdown-item" href="@Url.Action("ReporteCampana", "Home")">Reporte de Campa&ntilde;a</a></li>
+                            <li><a class="dropdown-item" href="@Url.Action("CampanaOrganizacion", "Home")">Campa&ntilde;a Organizaci&oacute;n</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                           data-bs-toggle="dropdown" aria-expanded="false">
+                            Finanzas
+                        </a>
+                        <ul class="dropdown-menu dropdown-pastel">
+                            <li><a class="dropdown-item" href="@Url.Action("MetodoFinanciacion", "Home")">M&eacute;todo Financiaci&oacute;n</a></li>
+                            <li><a class="dropdown-item" href="@Url.Action("TodoNadaModeloF", "Home")">Todo o Nada</a></li>
+                            <li><a class="dropdown-item" href="@Url.Action("FlexibleMetodo", "Home")">Flexible</a></li>
+                            <li><a class="dropdown-item" href="@Url.Action("Suscripcion", "Home")">Suscripciones</a></li>
+                            <li><a class="dropdown-item" href="@Url.Action("Donaciones", "Home")">Donaciones</a></li>
+                            <li><a class="dropdown-item" href="@Url.Action("Campanas", "Home")">Campanas</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container" style="margin-top: 1.5rem;">
+        @RenderBody()
+    </main>
+</body>
+
+</html>

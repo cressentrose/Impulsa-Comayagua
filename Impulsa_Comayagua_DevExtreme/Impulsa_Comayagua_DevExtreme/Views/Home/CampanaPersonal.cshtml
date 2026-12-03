@@ -1,0 +1,28 @@
+﻿@{
+    ViewData["Title"] = "CampanaPersonal";
+}
+
+<h2>CampanaPersonal</h2>
+
+@(Html.DevExtreme().DataGrid<Impulsa_Comayagua_DevExtreme.Models.CampañaPersonal>()
+    .DataSource(ds => ds.WebApi()
+        .Controller("CampanaPersonal")
+        .LoadAction("Get")
+        .InsertAction("Post")
+        .UpdateAction("Put")
+        .DeleteAction("Delete")
+        .Key("Id")
+    )
+    .RemoteOperations(true)
+    .Columns(columns => {
+
+        columns.AddFor(m => m.Id);
+
+        columns.AddFor(m => m.RelacionConBeneficiario);
+    })
+    .Editing(e => e
+        .AllowAdding(true)
+        .AllowUpdating(true)
+        .AllowDeleting(true)
+    )
+)

@@ -1,0 +1,36 @@
+﻿@{
+    ViewData["Title"] = "Usuarios";
+}
+
+<h2>Usuarios</h2>
+
+@(Html.DevExtreme().DataGrid<Impulsa_Comayagua_DevExtreme.Models.Usuarios>()
+    .DataSource(ds => ds.WebApi()
+        .Controller("Usuario")
+        .LoadAction("Get")
+        .InsertAction("Post")
+        .UpdateAction("Put")
+        .DeleteAction("Delete")
+        .Key("Id")
+    )
+    .RemoteOperations(true)
+    .Columns(columns => {
+
+        columns.AddFor(m => m.Id);
+
+        columns.AddFor(m => m.NombreCompleto);
+
+        columns.AddFor(m => m.CorreoElectronico);
+
+        columns.AddFor(m => m.Telefono);
+
+        columns.AddFor(m => m.Pais);
+
+        columns.AddFor(m => m.Ciudad);
+    })
+    .Editing(e => e
+        .AllowAdding(true)
+        .AllowUpdating(true)
+        .AllowDeleting(true)
+    )
+)

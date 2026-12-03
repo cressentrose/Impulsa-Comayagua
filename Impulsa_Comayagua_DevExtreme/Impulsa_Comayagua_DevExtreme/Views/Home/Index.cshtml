@@ -1,0 +1,86 @@
+@{
+    ViewBag.Title = "Inicio";
+}
+
+<section class="hero-pastel">
+    <img src="~/Content/img/nutria.jpeg" width="40" height="40" />
+
+    <h1>Impulsa Comayagua</h1>
+    <p class="lead">
+        Plataforma de campa&ntilde;as de recaudaci&oacute;n para impulsar proyectos, personas y organizaciones de Comayagua.
+    </p>
+</section>
+
+<section class="seccion-inicio">
+
+    <h2>&iquest;Qu&eacute; es Impulsa Comayagua?</h2>
+    <p>
+        es una plataforma de <strong>crowdfunding</strong>
+        (financiamiento colectivo) que conecta a personas y organizaciones que
+        tienen una causa o un proyecto con ciudadanos dispuestos a apoyarlos.
+        Aqu&iacute; cualquier persona puede crear una campa&ntilde;a, contar su historia,
+        fijar una meta y recibir donaciones de la comunidad.
+    </p>
+</section>
+<section class="seccion-inicio">
+    <h2>C&oacute;mo funciona</h2>
+    <div class="row g-3">
+        <div class="col-md-4">
+            <div class="tarjeta-pastel paso">
+                <span class="paso-numero">1</span>
+                <h3>Cree su usuario</h3>
+                <p>Reg&iacute;strese con sus datos para formar parte de la comunidad de Impulsa Comayagua.</p>
+                <a class="btn-pastel" href="@Url.Action("Usuarios", "Home")">Crear usuario</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="tarjeta-pastel paso">
+                <span class="paso-numero">2</span>
+                <h3>Crear una campa&ntilde;a</h3>
+                <p>Cuente su historia, defina su meta y el m&eacute;todo de financiaci&oacute;n que prefiera.</p>
+                <a class="btn-pastel" href="@Url.Action("Campanas", "Home")">Crear campa&ntilde;a</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="tarjeta-pastel paso">
+                <span class="paso-numero">3</span>
+                <h3>Dona</h3>
+                <p>Apoya las campa&ntilde;as que m&aacute;s le inspiren y siga c&oacute;mo avanzan.</p>
+                <a class="btn-pastel" href="@Url.Action("Donaciones", "Home")">Donar</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="seccion-inicio">
+    <h2>Nuestros objetivos</h2>
+    <div class="row g-3">
+        <div class="col-md-4">
+            <div class="tarjeta-pastel">
+                <h3>QUEREMOS</h3>
+                <p>Ayudar a las personas con sus metas.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="tarjeta-pastel">
+                <h3>PODEMOS</h3>
+                <p>Reconocer proyectos independientes.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="tarjeta-pastel">
+                <h3>BUSCAMOS</h3>
+                <p>Apoyar a peque&ntilde;as y grandes empresas.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="seccion-inicio">
+    <h2>Contacto</h2>
+    <p>
+        Correo: <a href="mailto:impulsacomayagua&#64;gmail.com">impulsacomayagua&#64;gmail.com</a><br />
+        Tel&eacute;fono: +504 0000-0000<br />
+        Comayagua, Honduras
+    </p>
+</section>

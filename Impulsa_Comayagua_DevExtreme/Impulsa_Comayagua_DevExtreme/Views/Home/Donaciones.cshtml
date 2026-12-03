@@ -1,0 +1,32 @@
+﻿@{
+    ViewData["Title"] = "Donacion";
+}
+
+<h2>Donaciones</h2>
+
+@(Html.DevExtreme().DataGrid<Impulsa_Comayagua_DevExtreme.Models.Donacion>()
+    .DataSource(ds => ds.WebApi()
+        .Controller("Donaciones")
+        .LoadAction("Get")
+        .InsertAction("Post")
+        .UpdateAction("Put")
+        .DeleteAction("Delete")
+        .Key("Id")
+    )
+    .RemoteOperations(true)
+    .Columns(columns => {
+
+        columns.AddFor(m => m.Id);
+
+        columns.AddFor(m => m.Monto);
+
+        columns.AddFor(m => m.Mensaje);
+
+        columns.AddFor(m => m.Anonima);
+    })
+    .Editing(e => e
+        .AllowAdding(true)
+        .AllowUpdating(true)
+        .AllowDeleting(true)
+    )
+)

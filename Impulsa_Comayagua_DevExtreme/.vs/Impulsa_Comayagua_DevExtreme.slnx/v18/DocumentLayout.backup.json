@@ -1,0 +1,456 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|c:\\users\\user\\source\\repos\\impulsa_comayagua_devextreme\\impulsa_comayagua_devextreme\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\views\\home\\todonadamodelof.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\home\\todonadamodelof.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\views\\home\\organizacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\home\\organizacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\views\\home\\campanas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\home\\campanas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\scripts\\dx-exceljs-fork.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\scripts\\dx-exceljs-fork.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\controllers\\donacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\controllers\\donacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\app_start\\devextremebundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\app_start\\devextremebundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\content\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\content\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\views\\home\\reportecampana.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\home\\reportecampana.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\views\\home\\metodofinanciacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\home\\metodofinanciacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\views\\home\\campanapersonal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\home\\campanapersonal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\views\\home\\campanaorganizacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\home\\campanaorganizacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\views\\home\\solicitudretiro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\home\\solicitudretiro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\views\\home\\flexiblemetodo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\home\\flexiblemetodo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\views\\home\\suscripcion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\home\\suscripcion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\models\\suscripcion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\models\\suscripcion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\models\\flexiblemetodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\models\\flexiblemetodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\models\\todonadamodelof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\models\\todonadamodelof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\views\\home\\rolusuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\home\\rolusuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\views\\home\\donaciones.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\home\\donaciones.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\views\\home\\categorias.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\home\\categorias.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\impulsa_comayagua_devextreme\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9511AAD6-7723-4B64-9AF2-187C405AF79D}|Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj|solutionrelative:impulsa_comayagua_devextreme\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T14:41:55.697Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Site.css",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Content\\Site.css",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Content\\Site.css",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Content\\Site.css",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Content\\Site.css",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-29T16:53:07.975Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T14:14:22.249Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "dx-exceljs-fork.min.js",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Scripts\\dx-exceljs-fork.min.js",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Scripts\\dx-exceljs-fork.min.js",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Scripts\\dx-exceljs-fork.min.js",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Scripts\\dx-exceljs-fork.min.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-02T15:31:29.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DevExtremeBundleConfig.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\App_Start\\DevExtremeBundleConfig.cs",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\App_Start\\DevExtremeBundleConfig.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\App_Start\\DevExtremeBundleConfig.cs",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\App_Start\\DevExtremeBundleConfig.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwBkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T20:12:49.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Content\\bootstrap.css",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Content\\bootstrap.css",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Content\\bootstrap.css",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Content\\bootstrap.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-29T16:21:57.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TodoNadaModeloF.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\TodoNadaModeloF.cshtml",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\TodoNadaModeloF.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\TodoNadaModeloF.cshtml",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\TodoNadaModeloF.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T03:49:35.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MetodoFinanciacion.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\MetodoFinanciacion.cshtml",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\MetodoFinanciacion.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\MetodoFinanciacion.cshtml",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\MetodoFinanciacion.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T03:48:15.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CampanaPersonal.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\CampanaPersonal.cshtml",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\CampanaPersonal.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\CampanaPersonal.cshtml",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\CampanaPersonal.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T03:47:35.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CampanaOrganizacion.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\CampanaOrganizacion.cshtml",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\CampanaOrganizacion.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\CampanaOrganizacion.cshtml",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\CampanaOrganizacion.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T03:46:58.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SolicitudRetiro.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\SolicitudRetiro.cshtml",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\SolicitudRetiro.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\SolicitudRetiro.cshtml",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\SolicitudRetiro.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T03:46:15.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReporteCampana.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\ReporteCampana.cshtml",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\ReporteCampana.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\ReporteCampana.cshtml",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\ReporteCampana.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T03:43:20.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FlexibleMetodo.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\FlexibleMetodo.cshtml",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\FlexibleMetodo.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\FlexibleMetodo.cshtml",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\FlexibleMetodo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T03:42:24.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Suscripcion.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\Suscripcion.cshtml",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\Suscripcion.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\Suscripcion.cshtml",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\Suscripcion.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T00:04:36.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Suscripcion.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Models\\Suscripcion.cs",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Models\\Suscripcion.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Models\\Suscripcion.cs",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Models\\Suscripcion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T23:59:09.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FlexibleMetodo.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Models\\FlexibleMetodo.cs",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Models\\FlexibleMetodo.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Models\\FlexibleMetodo.cs",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Models\\FlexibleMetodo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T23:58:32.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TodoNadaModeloF.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Models\\TodoNadaModeloF.cs",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Models\\TodoNadaModeloF.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Models\\TodoNadaModeloF.cs",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Models\\TodoNadaModeloF.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T23:57:41.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RolUsuario.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\RolUsuario.cshtml",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\RolUsuario.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\RolUsuario.cshtml",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\RolUsuario.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T22:42:16.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Campanas.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\Campanas.cshtml",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\Campanas.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\Campanas.cshtml",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\Campanas.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T22:37:06.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Categorias.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\Categorias.cshtml",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\Categorias.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\Categorias.cshtml",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\Categorias.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-27T16:26:00.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Donaciones.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\Donaciones.cshtml",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\Donaciones.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\Donaciones.cshtml",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\Donaciones.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-27T15:50:24.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Organizacion.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\Organizacion.cshtml",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\Organizacion.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Home\\Organizacion.cshtml",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Home\\Organizacion.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-27T15:47:49.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DonacionController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Controllers\\DonacionController.cs",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Controllers\\DonacionController.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Controllers\\DonacionController.cs",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Controllers\\DonacionController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAG8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T15:30:14.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategoriaController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Controllers\\CategoriaController.cs",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Controllers\\CategoriaController.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Controllers\\CategoriaController.cs",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Controllers\\CategoriaController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAEkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T15:29:32.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Web.config",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Web.config",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Web.config",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Web.config",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAEwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-11-26T15:58:02.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAmwHMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T15:25:09.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Web.config",
+              "RelativeDocumentMoniker": "Impulsa_Comayagua_DevExtreme\\Views\\Web.config",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Views\\Web.config",
+              "RelativeToolTip": "Impulsa_Comayagua_DevExtreme\\Views\\Web.config",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-11-25T03:14:59.465Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
