@@ -141,7 +141,7 @@
     <Content Include="Content\dx.softblue.compact.css" />
     <Content Include="Content\dx.softblue.css" />
     <Content Include="Content\fonts\Roboto-OFL.txt" />
-    <Content Include="Content\img\nutria.jpeg" />
+    <Content Include="Content\img\nutria.png" />
     <Content Include="Content\Site.css" />
     <Content Include="DevExtremeScaffolding_Readme.txt" />
     <Content Include="favicon.ico" />

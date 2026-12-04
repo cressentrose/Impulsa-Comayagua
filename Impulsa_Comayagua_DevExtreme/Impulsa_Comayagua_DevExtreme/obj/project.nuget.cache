@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "qj9zA0h2kcg=",
+  "dgSpecHash": "+1Hmmmc8MGY=",
   "success": true,
-  "projectFilePath": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj",
+  "projectFilePath": "C:\\Users\\USER\\source\\repos\\ProyectoFinalPOO\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\USER\\.nuget\\packages\\antlr\\3.5.0.2\\antlr.3.5.0.2.nupkg.sha512",
     "C:\\Users\\USER\\.nuget\\packages\\devextreme.aspnet.data\\5.1.0\\devextreme.aspnet.data.5.1.0.nupkg.sha512",
@@ -35,9 +35,9 @@
       "code": "NU1602",
       "level": "Warning",
       "message": "Microsoft.AspNet.Web.Optimization 1.1.3 no proporciona un límite inferior inclusivo para la dependencia Microsoft.Web.Infrastructure. Microsoft.Web.Infrastructure 1.0.0 se resolvió en su lugar.",
-      "projectPath": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj",
+      "projectPath": "C:\\Users\\USER\\source\\repos\\ProyectoFinalPOO\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj",
+      "filePath": "C:\\Users\\USER\\source\\repos\\ProyectoFinalPOO\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj",
       "libraryId": "Microsoft.Web.Infrastructure",
       "targetGraphs": [
         ".NETFramework,Version=v4.7.2",

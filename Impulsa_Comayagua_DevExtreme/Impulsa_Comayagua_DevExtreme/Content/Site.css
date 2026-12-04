@@ -3,7 +3,8 @@ body {
 }
 @font-face {
     font-family: 'TT ChocolatesBold';
-    src: url('fonts/TTChocolatesBold.woff') format('truetype');
+    src: url('fonts/TTChocolatesBold.woff2') format('woff2'), 
+        url('fonts/TTChocolatesBold.woff') format('woff');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -151,3 +152,107 @@ body {
         background-color: #CDEAC0;
         color: var(--verde-savia);
     }
+
+
+@keyframes entrada-pagina {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+main.container {
+    animation: entrada-pagina 0.45s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    main.container {
+        animation: none;
+    }
+}
+
+
+
+/* Tablas*/
+.dx-datagrid {
+    background-color: #FFFFFF;
+    border: 1px solid #CDEAC0;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(80, 125, 42, 0.08);
+    overflow: hidden;
+}
+
+.dx-datagrid-headers {
+    background-color: #F3FAF1;
+    color: var(--verde-savia);
+    font-size: 1.05rem;
+}
+
+    .dx-datagrid-headers .dx-header-row > td {
+        border-bottom: 2px solid #CDEAC0;
+    }
+
+.dx-datagrid-rowsview .dx-data-row > td:not(.dx-editor-cell) {
+    padding: 10px 12px;
+}
+
+.dx-datagrid-rowsview .dx-row-alt > td {
+    background-color: #F7FBF5 !important;
+}
+
+.dx-datagrid-rowsview .dx-data-row.dx-state-hover > td {
+    background-color: #E8F5E9 !important;
+}
+
+.dx-link {
+    color: var(--verde-savia);
+}
+
+/*Botones, campos y ventanas */
+.dx-button {
+    border-radius: 8px;
+}
+
+    .dx-button.dx-button-default {
+        background-color: #7FB069;
+        border-color: #7FB069;
+        color: #FFFFFF;
+    }
+
+        .dx-button.dx-button-default.dx-state-hover {
+            background-color: #6FA05A;
+            border-color: #6FA05A;
+        }
+
+        .dx-button.dx-button-default.dx-state-active {
+            background-color: #5F8F4B;
+            border-color: #5F8F4B;
+        }
+
+.dx-texteditor.dx-editor-outlined {
+    border-radius: 8px;
+}
+
+    .dx-texteditor.dx-editor-outlined.dx-state-focused {
+        border-color: #7FB069;
+    }
+
+.dx-popup-wrapper .dx-overlay-content {
+    border-radius: 14px;
+}
+
+.dx-popup-title {
+    background-color: #F3FAF1;
+    color: var(--verde-savia);
+    font-size: 1.2rem;
+}
+
+.dx-pager .dx-page.dx-selection {
+    background-color: #CDEAC0;
+    color: var(--verde-savia);
+}

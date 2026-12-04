@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj": {}
+    "C:\\Users\\USER\\source\\repos\\ProyectoFinalPOO\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj": {}
   },
   "projects": {
-    "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj": {
+    "C:\\Users\\USER\\source\\repos\\ProyectoFinalPOO\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj",
+        "projectUniqueName": "C:\\Users\\USER\\source\\repos\\ProyectoFinalPOO\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj",
         "projectName": "Impulsa_Comayagua_DevExtreme",
-        "projectPath": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj",
+        "projectPath": "C:\\Users\\USER\\source\\repos\\ProyectoFinalPOO\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj",
         "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\USER\\source\\repos\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\obj\\",
+        "outputPath": "C:\\Users\\USER\\source\\repos\\ProyectoFinalPOO\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\obj\\",
         "projectStyle": "PackageReference",
         "skipContentFileWrite": true,
         "UsingMicrosoftNETSdk": false,
