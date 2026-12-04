@@ -256,3 +256,28 @@ main.container {
     background-color: #CDEAC0;
     color: var(--verde-savia);
 }
+
+    /* Fondos*/
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.12;
+}
+
+/*body.fondo-inicio::before {
+    background-image: url('img/inicio.jpg');
+}*/
+
+body.fondo-usuarios::before {
+    background-image: url('img/usuarios.jpeg');
+}
+
+body.fondo-beneficiarios::before {
+    background-image: url('img/beneficiarios.jpeg');
+}
