@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\USER\\source\\repos\\ProyectoFinalPOO\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj": {}
+    "C:\\Users\\user\\Documents\\Zoom\\POO\\CARPETA_DEFINITIVA_Proyecto_Final_POO\\Impulsa-Comayagua\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj": {}
   },
   "projects": {
-    "C:\\Users\\USER\\source\\repos\\ProyectoFinalPOO\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj": {
+    "C:\\Users\\user\\Documents\\Zoom\\POO\\CARPETA_DEFINITIVA_Proyecto_Final_POO\\Impulsa-Comayagua\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\USER\\source\\repos\\ProyectoFinalPOO\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\Zoom\\POO\\CARPETA_DEFINITIVA_Proyecto_Final_POO\\Impulsa-Comayagua\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj",
         "projectName": "Impulsa_Comayagua_DevExtreme",
-        "projectPath": "C:\\Users\\USER\\source\\repos\\ProyectoFinalPOO\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj",
-        "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\USER\\source\\repos\\ProyectoFinalPOO\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\obj\\",
+        "projectPath": "C:\\Users\\user\\Documents\\Zoom\\POO\\CARPETA_DEFINITIVA_Proyecto_Final_POO\\Impulsa-Comayagua\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme.csproj",
+        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\user\\Documents\\Zoom\\POO\\CARPETA_DEFINITIVA_Proyecto_Final_POO\\Impulsa-Comayagua\\Impulsa_Comayagua_DevExtreme\\Impulsa_Comayagua_DevExtreme\\obj\\",
         "projectStyle": "PackageReference",
         "skipContentFileWrite": true,
         "UsingMicrosoftNETSdk": false,
@@ -20,7 +20,7 @@
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 26.1.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"

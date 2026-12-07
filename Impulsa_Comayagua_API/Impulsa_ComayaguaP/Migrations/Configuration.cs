@@ -4,22 +4,32 @@
     using System.Data.Entity;
     using System.Data.Entity.Migrations;
     using System.Linq;
+    using Impulsa_ComayaguaP.Models;
+    using Impulsa_ComayaguaP.Security;
 
     internal sealed class Configuration : DbMigrationsConfiguration<Impulsa_ComayaguaP.Models.DbContextImpulsa_ComayaguaP>
     {
         public Configuration()
         {
             AutomaticMigrationsEnabled = true;
-            AutomaticMigrationDataLossAllowed = true;
             ContextKey = "Impulsa_ComayaguaP.Models.DbContextImpulsa_ComayaguaP";
         }
 
         protected override void Seed(Impulsa_ComayaguaP.Models.DbContextImpulsa_ComayaguaP context)
         {
-            //  This method will be called after migrating to the latest version.
+            const string correoAdmin = "admin@impulsa.hn";
 
-            //  You can use the DbSet<T>.AddOrUpdate() helper extension method
-            //  to avoid creating duplicate seed data.
+            if (!context.Credenciales.Any(c => c.CorreoElectronico == correoAdmin))
+            {
+                var salt = PasswordHasher.GenerarSalt();
+                context.Credenciales.Add(new Credencial
+                {
+                    CorreoElectronico = correoAdmin,
+                    Salt = salt,
+                    PasswordHash = PasswordHasher.Hash("Admin12345!", salt),
+                    Rol = "Administrador"
+                });
+            }
         }
     }
 }

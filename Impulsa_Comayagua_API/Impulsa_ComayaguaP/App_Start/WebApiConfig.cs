@@ -1,7 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Web.Http;
+﻿using System.Web.Http;
+using Impulsa_ComayaguaP.Security;
 
 namespace Impulsa_ComayaguaP
 {
@@ -9,9 +7,12 @@ namespace Impulsa_ComayaguaP
     {
         public static void Register(HttpConfiguration config)
         {
-            // Configuración y servicios de Web API
+            // JWT: lee y valida el token en cada petición
+            config.MessageHandlers.Add(new JwtAuthHandler());
 
-            // Rutas de Web API
+            // Todo el API exige token, salvo lo marcado con [AllowAnonymous]
+            config.Filters.Add(new AuthorizeAttribute());
+
             config.MapHttpAttributeRoutes();
 
             config.Routes.MapHttpRoute(

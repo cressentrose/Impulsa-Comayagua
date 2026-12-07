@@ -7,13 +7,13 @@ namespace Impulsa_ComayaguaP.Migrations
     using System.Resources;
     
     [GeneratedCode("EntityFramework.Migrations", "6.5.2")]
-    public sealed partial class InitialCreate : IMigrationMetadata
+    public sealed partial class BaseInicial : IMigrationMetadata
     {
-        private readonly ResourceManager Resources = new ResourceManager(typeof(InitialCreate));
+        private readonly ResourceManager Resources = new ResourceManager(typeof(BaseInicial));
         
         string IMigrationMetadata.Id
         {
-            get { return "202611162358579_InitialCreate"; }
+            get { return "202612062232489_BaseInicial"; }
         }
         
         string IMigrationMetadata.Source

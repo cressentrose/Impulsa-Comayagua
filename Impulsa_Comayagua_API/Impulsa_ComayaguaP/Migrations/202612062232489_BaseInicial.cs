@@ -3,7 +3,7 @@
     using System;
     using System.Data.Entity.Migrations;
     
-    public partial class InitialCreate : DbMigration
+    public partial class BaseInicial : DbMigration
     {
         public override void Up()
         {
@@ -18,11 +18,12 @@
                         Pais = c.String(),
                         Ciudad = c.String(),
                         UsuarioReceptorId = c.Int(),
+                        Discriminator = c.String(nullable: false, maxLength: 128),
                     })
                 .PrimaryKey(t => t.Id);
             
             CreateTable(
-                "dbo.Campaña",
+                "dbo.Campanas",
                 c => new
                     {
                         Id = c.Int(nullable: false, identity: true),
@@ -32,6 +33,7 @@
                         Historia = c.String(),
                         MontoRecaudado = c.Double(nullable: false),
                         Activa = c.Boolean(nullable: false),
+                        CategoriaId = c.Int(),
                         FechaLimite = c.DateTime(nullable: false),
                         CampañaPerId = c.Int(),
                         RelacionConBeneficiario = c.String(),
@@ -67,34 +69,59 @@
                 .PrimaryKey(t => t.CategoriaId);
             
             CreateTable(
+                "dbo.Credenciales",
+                c => new
+                    {
+                        Id = c.Int(nullable: false, identity: true),
+                        CorreoElectronico = c.String(nullable: false, maxLength: 150),
+                        PasswordHash = c.String(nullable: false),
+                        Salt = c.String(nullable: false),
+                        Rol = c.String(nullable: false, maxLength: 50),
+                        UsuarioId = c.Int(),
+                    })
+                .PrimaryKey(t => t.Id)
+                .Index(t => t.CorreoElectronico, unique: true);
+            
+            CreateTable(
                 "dbo.Donacions",
                 c => new
                     {
+                        Id = c.Int(nullable: false, identity: true),
                         Monto = c.Double(nullable: false),
                         Mensaje = c.String(),
                         Anonima = c.Boolean(nullable: false),
+                        BeneficiarioId_Id = c.Int(),
+                        CampañaId_Id = c.Int(),
+                        UsuarioId_Id = c.Int(),
                     })
-                .PrimaryKey(t => t.Monto);
+                .PrimaryKey(t => t.Id)
+                .ForeignKey("dbo.Usuarios", t => t.BeneficiarioId_Id)
+                .ForeignKey("dbo.Campanas", t => t.CampañaId_Id)
+                .ForeignKey("dbo.Usuarios", t => t.UsuarioId_Id)
+                .Index(t => t.BeneficiarioId_Id)
+                .Index(t => t.CampañaId_Id)
+                .Index(t => t.UsuarioId_Id);
             
             CreateTable(
                 "dbo.ModeloFinanciacions",
                 c => new
                     {
                         Id = c.Int(nullable: false, identity: true),
-                        MontoMensualSugerido = c.Double(),
+                        Nombre = c.String(),
+                        Descripcion = c.String(),
                         Discriminator = c.String(nullable: false, maxLength: 128),
                     })
                 .PrimaryKey(t => t.Id);
             
             CreateTable(
-                "dbo.ReporteCampaña",
+                "dbo.ReporteCampanas",
                 c => new
                     {
                         Id = c.Int(nullable: false, identity: true),
                         Campaña_Id = c.Int(),
                     })
                 .PrimaryKey(t => t.Id)
-                .ForeignKey("dbo.Campaña", t => t.Campaña_Id)
+                .ForeignKey("dbo.Campanas", t => t.Campaña_Id)
                 .Index(t => t.Campaña_Id);
             
             CreateTable(
@@ -122,24 +149,47 @@
                     })
                 .PrimaryKey(t => t.Id);
             
+            CreateTable(
+                "dbo.Suscripcions",
+                c => new
+                    {
+                        Id = c.Int(nullable: false, identity: true),
+                        MontoMensualSugerido = c.Double(nullable: false),
+                        CampañaId_Id = c.Int(),
+                    })
+                .PrimaryKey(t => t.Id)
+                .ForeignKey("dbo.Campanas", t => t.CampañaId_Id)
+                .Index(t => t.CampañaId_Id);
+            
         }
         
         public override void Down()
         {
-            DropForeignKey("dbo.ReporteCampaña", "Campaña_Id", "dbo.Campaña");
-            DropForeignKey("dbo.Campaña", "Organizacion_OrgId", "dbo.Organizacions");
-            DropForeignKey("dbo.Campaña", "user_Id", "dbo.Usuarios");
-            DropIndex("dbo.ReporteCampaña", new[] { "Campaña_Id" });
-            DropIndex("dbo.Campaña", new[] { "Organizacion_OrgId" });
-            DropIndex("dbo.Campaña", new[] { "user_Id" });
+            DropForeignKey("dbo.Suscripcions", "CampañaId_Id", "dbo.Campanas");
+            DropForeignKey("dbo.ReporteCampanas", "Campaña_Id", "dbo.Campanas");
+            DropForeignKey("dbo.Donacions", "UsuarioId_Id", "dbo.Usuarios");
+            DropForeignKey("dbo.Donacions", "CampañaId_Id", "dbo.Campanas");
+            DropForeignKey("dbo.Donacions", "BeneficiarioId_Id", "dbo.Usuarios");
+            DropForeignKey("dbo.Campanas", "Organizacion_OrgId", "dbo.Organizacions");
+            DropForeignKey("dbo.Campanas", "user_Id", "dbo.Usuarios");
+            DropIndex("dbo.Suscripcions", new[] { "CampañaId_Id" });
+            DropIndex("dbo.ReporteCampanas", new[] { "Campaña_Id" });
+            DropIndex("dbo.Donacions", new[] { "UsuarioId_Id" });
+            DropIndex("dbo.Donacions", new[] { "CampañaId_Id" });
+            DropIndex("dbo.Donacions", new[] { "BeneficiarioId_Id" });
+            DropIndex("dbo.Credenciales", new[] { "CorreoElectronico" });
+            DropIndex("dbo.Campanas", new[] { "Organizacion_OrgId" });
+            DropIndex("dbo.Campanas", new[] { "user_Id" });
+            DropTable("dbo.Suscripcions");
             DropTable("dbo.SolicitudRetiroes");
             DropTable("dbo.RolUsuarios");
-            DropTable("dbo.ReporteCampaña");
+            DropTable("dbo.ReporteCampanas");
             DropTable("dbo.ModeloFinanciacions");
             DropTable("dbo.Donacions");
+            DropTable("dbo.Credenciales");
             DropTable("dbo.Categorias");
             DropTable("dbo.Organizacions");
-            DropTable("dbo.Campaña");
+            DropTable("dbo.Campanas");
             DropTable("dbo.Usuarios");
         }
     }

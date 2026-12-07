@@ -25,6 +25,7 @@ namespace Impulsa_ComayaguaP.Models
         public DbSet<SolicitudRetiro> SolicitudRetiro { get; set; }
         public DbSet<Suscripcion> Suscripcion { get; set; }
         public DbSet<TodoNadaModeloF> TodoNadaModeloF { get; set; }
+        public DbSet<Credencial> Credenciales { get; set; }
     }
 
     }
